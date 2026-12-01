@@ -268,6 +268,48 @@ function renderMembers(data) {
   }).join("");
 }
 
+function renderPublications(data) {
+  const publications = sortedVisible(data.publications || []);
+  const categories = ["international", "domestic"];
+
+  categories.forEach((category) => {
+    const list = document.querySelector(`[data-publication-list="${category}"]`);
+    if (!list) return;
+
+    const items = publications.filter((publication) => publication.category === category);
+    if (!items.length) {
+      list.innerHTML = '<li class="notice">No publications are currently listed.</li>';
+      return;
+    }
+
+    list.innerHTML = items.map((publication) => {
+      const title = escapeHTML(publication.title || "");
+      const href = safeResource(publication.url || "");
+      const titleHTML = href
+        ? `<a href="${href}" target="_blank" rel="noopener noreferrer">${title}</a>`
+        : title;
+      return `<li class="publication-item">
+        <span class="pub-year">${escapeHTML(publication.year ?? "")}</span>
+        <div>
+          <p class="pub-title">${titleHTML}</p>
+          <p class="pub-authors">${escapeHTML(publication.authors || "")}</p>
+        </div>
+        <span class="pub-venue">${escapeHTML(publication.venue || "")}</span>
+      </li>`;
+    }).join("");
+  });
+}
+
+async function initializePublications() {
+  if (!document.querySelector("[data-publication-list]")) return;
+  try {
+    const data = await loadJSON(siteURL("data/publications.json"));
+    renderPublications(data);
+  } catch (error) {
+    console.warn("Publication data could not be loaded. The static fallback remains visible.", error);
+  }
+}
+
 async function initializeCourses() {
   try {
     const data = await loadJSON(siteURL("data/courses.json"));
@@ -330,3 +372,4 @@ if (window.location.protocol === "file:") {
 
 initializeCourses();
 initializeMembers();
+initializePublications();

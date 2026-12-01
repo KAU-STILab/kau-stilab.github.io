@@ -1,0 +1,125 @@
+{
+  "publications": [
+    {
+      "id": "pub-2026-robust-neural-surface",
+      "category": "international",
+      "year": 2026,
+      "title": "Robust Neural Surface Reconstruction without Geometric Perturbation",
+      "authors": "Jiyoon Shin and Sangwoo Hong",
+      "venue": "BMVC",
+      "url": "",
+      "visible": true,
+      "order": 1
+    },
+    {
+      "id": "pub-2026-geometry-preserving",
+      "category": "international",
+      "year": 2026,
+      "title": "Geometry-Preserving Robust Neural Reconstruction via Statistical Reweighting",
+      "authors": "Jiyoon Shin",
+      "venue": "CVPR Workshop SPAR-3D",
+      "url": "",
+      "visible": true,
+      "order": 2
+    },
+    {
+      "id": "pub-2026-bias-alleviation",
+      "category": "international",
+      "year": 2026,
+      "title": "Bias Alleviation through Network Pruning for Sparse and Debiased Models",
+      "authors": "Sangwoo Hong, Sehwan Kim, Hyungjun Joo, Hyeonggeun Han, Jiyoon Shin†, Yoav Wald, and Jungwoo Lee†",
+      "venue": "IEEE TIP",
+      "url": "",
+      "visible": true,
+      "order": 3
+    },
+    {
+      "id": "pub-2025-group-wise-flat-minima",
+      "category": "international",
+      "year": 2025,
+      "title": "Achieving Distributional Robustness with Group-wise Flat Minima",
+      "authors": "Seowon Ji, Seunghyun Moon, Jiyoon Shin, and Sangwoo Hong",
+      "venue": "Mathematics",
+      "url": "",
+      "visible": true,
+      "order": 4
+    },
+    {
+      "id": "pub-2025-plug-in-scheduler",
+      "category": "international",
+      "year": 2025,
+      "title": "A Plug-In Scheduler for Improved Deformable Medical Image Registration",
+      "authors": "Jiyoon Shin, Youngwook Kim†, and Jungwoo Lee†",
+      "venue": "IEEE Access",
+      "url": "",
+      "visible": true,
+      "order": 5
+    },
+    {
+      "id": "pub-2024-dual-hierarchical",
+      "category": "international",
+      "year": 2024,
+      "title": "Learning Dual Hierarchical Representation for 3D Surface Reconstruction",
+      "authors": "Jiyoon Shin, Youngwook Kim, Sangwoo Hong, and Jungwoo Lee",
+      "venue": "ACCV",
+      "url": "",
+      "visible": true,
+      "order": 6
+    },
+    {
+      "id": "pub-2024-nerflex",
+      "category": "international",
+      "year": 2024,
+      "title": "NeRFlex: Flexible Neural Radiance Fields with Diffeomorphic Deformation",
+      "authors": "Jiyoon Shin, Sangwoo Hong, and Jungwoo Lee",
+      "venue": "IEEE Access",
+      "url": "",
+      "visible": true,
+      "order": 7
+    },
+    {
+      "id": "pub-2023-mri-imputation",
+      "category": "international",
+      "year": 2023,
+      "title": "MRI Imputation based on Fused Index- and Intensity-Registration",
+      "authors": "Jiyoon Shin and Jungwoo Lee",
+      "venue": "WACV",
+      "url": "",
+      "visible": true,
+      "order": 8
+    },
+    {
+      "id": "pub-2024-fast-surface",
+      "category": "domestic",
+      "year": 2024,
+      "title": "Fast Surface Reconstruction from Voxels by Learning Hierarchical Latent Code Sets",
+      "authors": "Jiyoon Shin and Jungwoo Lee",
+      "venue": "KICS Symposium",
+      "url": "",
+      "visible": true,
+      "order": 1
+    },
+    {
+      "id": "pub-2022-3d-mri-imputation",
+      "category": "domestic",
+      "year": 2022,
+      "title": "3D MRI Imputation Using Learned Registration Fields",
+      "authors": "Jiyoon Shin and Jungwoo Lee",
+      "venue": "KICS Symposium",
+      "url": "",
+      "visible": true,
+      "order": 2
+    },
+    {
+      "id": "pub-2021-kr-word-bank",
+      "category": "domestic",
+      "year": 2021,
+      "title": "Capturing Korea's Social Issues using KR-Word Bank Algorithm",
+      "authors": "Jiyoon Shin and Jungwoo Lee",
+      "venue": "KICS Symposium",
+      "url": "",
+      "visible": true,
+      "order": 3
+    }
+  ]
+}

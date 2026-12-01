@@ -244,6 +244,8 @@ main p a:hover, main td a:hover, main li a:not(.course-link):hover { text-decora
 .pub-year, .pub-venue { color: var(--muted); font-size: 14px; }
 .pub-venue { text-align: right; }
 .pub-title { margin: 0 0 4px; font-size: 17px; font-weight: 500; }
+.pub-title a { color: inherit; text-decoration: none; }
+.pub-title a:hover, .pub-title a:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
 .pub-authors { margin: 0; color: var(--muted); font-size: 14px; }
 
 /* ---------- Projects ---------- */
